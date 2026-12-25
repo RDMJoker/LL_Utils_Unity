@@ -175,12 +175,12 @@ namespace LL_Unity_Utils.Generic
         {
             int x, y;
             GetXY(_worldPos, out x, out y);
-            return !(x >= 0 && y >= 0 && x < Width && y < Height);
+            return !(x >= 0 && y >= 0 && x < gridArray.GetLength(0) && y < gridArray.GetLength(1));
         }
 
         public bool IsOutsideBounds(int _x, int _y)
         {
-            return !(_x >= 0 && _y >= 0 && _x < Width && _y < Height);
+            return !(_x >= 0 && _y >= 0 && _x < gridArray.GetLength(0) && y < gridArray.GetLength(1));
         }
 
         public bool IsOutsideBounds(Vector2Int _arrayPos)
