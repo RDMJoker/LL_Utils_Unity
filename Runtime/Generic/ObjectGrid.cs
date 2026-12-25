@@ -180,7 +180,7 @@ namespace LL_Unity_Utils.Generic
 
         public bool IsOutsideBounds(int _x, int _y)
         {
-            return !(_x >= 0 && _y >= 0 && _x < gridArray.GetLength(0) && y < gridArray.GetLength(1));
+            return !(_x >= 0 && _y >= 0 && _x < gridArray.GetLength(0) && _y < gridArray.GetLength(1));
         }
 
         public bool IsOutsideBounds(Vector2Int _arrayPos)
